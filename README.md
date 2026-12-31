@@ -65,9 +65,11 @@
 ### Updating & Cross-Device Sync
 * **Built-in Update Checks:** Both Windows and Android silently check [`version.json`](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/version.json) at most once every 24 hours (offline-safe) and notify you when a newer release is available. Windows also includes a built-in sidecar `yt-dlp.exe` auto-updater.
 * **Cross-Device Sync (`groove_bubble_sync.json`):**
-  * **Windows:** Open the **Import** drawer → **Device Sync** → **Export Sync** / **Import Sync**.
-  * **Android:** Open **Library** → tap the **Export** / **Import** sync icons to save or load `groove_bubble_sync.json` directly via Google Drive.
-  * Sync merges by timestamp so playlists, likes, dislikes, history, and spoken-word resume points from both devices survive.
+  * **Private to your account:** Each person uses their own `groove_bubble_sync.json` file in their own Google Drive (or any folder/cloud drive they pick). Nothing is uploaded to a shared server, and libraries never mix unless you intentionally share a file.
+  * **Windows:** Open the Import drawer → Device Sync → Export Sync / Import Sync.
+  * **Android:** Open Library → tap the Export / Import sync icons to save or load `groove_bubble_sync.json` via Google Drive.
+  * **What syncs:** Playlists (with track order), likes, dislikes, listening history, subscribed podcasts, saved audiobooks, and spoken-word resume points, merged by timestamp so changes from both devices survive.
+  * **What stays local:** Downloaded audiobook files, EQ/speed/visualizer settings, caches, and API keys.
 
 ### What's Included & Checksums
 Each release publishes four clean artifacts:
