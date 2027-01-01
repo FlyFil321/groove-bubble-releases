@@ -7,7 +7,7 @@
   <p><em>Ad-free music, FM stations, podcasts, and audiobooks in a lightweight 1970s hi-fi stereo deck for Windows &amp; Android.</em></p>
 
   <p>
-    <a href="https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Windows-v1.0.2.zip"><strong>Download for Windows (.zip)</strong></a>
+    <a href="https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Windows-v1.0.3.zip"><strong>Download for Windows (.zip)</strong></a>
     &nbsp;&nbsp;•&nbsp;&nbsp;
     <a href="https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-v1.0.1.apk"><strong>Download for Android (.apk)</strong></a>
     &nbsp;&nbsp;•&nbsp;&nbsp;
@@ -30,8 +30,8 @@
 
 ## Install & First-Run Tips
 
-### Windows (`GrooveBubble-Windows-v1.0.2.zip`)
-1. Download **[GrooveBubble-Windows-v1.0.2.zip](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Windows-v1.0.2.zip)** and unzip it anywhere (keep the entire `GrooveBubble` folder together).
+### Windows (`GrooveBubble-Windows-v1.0.3.zip`)
+1. Download **[GrooveBubble-Windows-v1.0.3.zip](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Windows-v1.0.3.zip)** and unzip it anywhere (keep the entire `GrooveBubble` folder together).
 2. Run **`Create Desktop Shortcut.bat`** (optional) or double-click **`GrooveBubble.exe`** to launch.
 3. **Windows SmartScreen note:** Because this is an unsigned portable app, Windows may show a *"Windows protected your PC"* prompt on first launch — click **More info** → **Run anyway**.
 4. **Local data:** Your library database (`groove_bubble.db`), logs, `.env`, and `media/` are stored under **`%LOCALAPPDATA%\GrooveBubble\`** (with automatic one-time migration if upgrading from an older folder), so replacing the app folder during updates never touches your playlists or likes.
@@ -73,7 +73,7 @@
 
 ### What's Included & Checksums
 Each release publishes four clean artifacts:
-* `GrooveBubble-Windows-v1.0.2.zip` — Portable Windows desktop app (`GrooveBubble.exe`, bundled FFmpeg/FFprobe, shortcut helper)
+* `GrooveBubble-Windows-v1.0.3.zip` — Portable Windows desktop app (`GrooveBubble.exe`, bundled FFmpeg/FFprobe, shortcut helper)
 * `GrooveBubble-v1.0.1.apk` — Standalone Android app
 * [`version.json`](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/version.json) — Machine-readable release manifest with **SHA-256 checksums** for both downloads
 * `INSTALL.txt` — Offline quick-start guide
