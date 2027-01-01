@@ -7,9 +7,9 @@
   <p><em>Ad-free music, FM stations, podcasts, and audiobooks in a lightweight 1970s hi-fi stereo deck for Windows &amp; Android.</em></p>
 
   <p>
-    <a href="https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Windows-v1.0.0.zip"><strong>Download for Windows (.zip)</strong></a>
+    <a href="https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Windows-v1.0.1.zip"><strong>Download for Windows (.zip)</strong></a>
     &nbsp;&nbsp;•&nbsp;&nbsp;
-    <a href="https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-v1.0.0.apk"><strong>Download for Android (.apk)</strong></a>
+    <a href="https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-v1.0.1.apk"><strong>Download for Android (.apk)</strong></a>
     &nbsp;&nbsp;•&nbsp;&nbsp;
     <a href="https://github.com/FlyFil321/groove-bubble-releases/releases"><strong>All Releases</strong></a>
   </p>
@@ -30,14 +30,14 @@
 
 ## Install & First-Run Tips
 
-### Windows (`GrooveBubble-Windows-v1.0.0.zip`)
-1. Download **[GrooveBubble-Windows-v1.0.0.zip](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Windows-v1.0.0.zip)** and unzip it anywhere (keep the entire `GrooveBubble` folder together).
+### Windows (`GrooveBubble-Windows-v1.0.1.zip`)
+1. Download **[GrooveBubble-Windows-v1.0.1.zip](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Windows-v1.0.1.zip)** and unzip it anywhere (keep the entire `GrooveBubble` folder together).
 2. Run **`Create Desktop Shortcut.bat`** (optional) or double-click **`GrooveBubble.exe`** to launch.
 3. **Windows SmartScreen note:** Because this is an unsigned portable app, Windows may show a *"Windows protected your PC"* prompt on first launch — click **More info** → **Run anyway**.
 4. **Local data:** Your library database (`groove_bubble.db`) and any local files in `media/` stay right beside `GrooveBubble.exe`. When updating later, replace the app files while keeping `groove_bubble.db` and `media/` intact.
 
-### Android (`GrooveBubble-v1.0.0.apk`)
-1. Download **[GrooveBubble-v1.0.0.apk](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-v1.0.0.apk)** on your phone (or open it from Google Drive).
+### Android (`GrooveBubble-v1.0.1.apk`)
+1. Download **[GrooveBubble-v1.0.1.apk](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-v1.0.1.apk)** on your phone (or open it from Google Drive).
 2. Tap the `.apk` file and allow **"Install unknown apps"** for your browser or Files app if prompted, then tap **Install**.
 3. **Permissions:** Microphone permission is only requested if you tap the voice-command mic button.
 4. **Sample voice commands:**
@@ -73,7 +73,7 @@
 
 ### What's Included & Checksums
 Each release publishes four clean artifacts:
-* `GrooveBubble-Windows-v1.0.0.zip` — Portable Windows desktop app (`GrooveBubble.exe`, bundled FFmpeg/FFprobe, shortcut helper)
-* `GrooveBubble-v1.0.0.apk` — Standalone Android app
+* `GrooveBubble-Windows-v1.0.1.zip` — Portable Windows desktop app (`GrooveBubble.exe`, bundled FFmpeg/FFprobe, shortcut helper)
+* `GrooveBubble-v1.0.1.apk` — Standalone Android app
 * [`version.json`](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/version.json) — Machine-readable release manifest with **SHA-256 checksums** for both downloads
 * `INSTALL.txt` — Offline quick-start guide
