@@ -7,11 +7,11 @@
   <p><em>Ad-free music, FM stations, podcasts, and audiobooks in a lightweight 1970s hi-fi stereo deck for Windows &amp; Android.</em></p>
 
   <p>
-    <a href="https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Setup-v1.1.0.exe"><strong>Download for Windows (Installer)</strong></a>
+    <a href="https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Setup-v1.2.0.exe"><strong>Download for Windows (Installer)</strong></a>
     &nbsp;&nbsp;•&nbsp;&nbsp;
-    <a href="https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Windows-v1.1.0.zip"><strong>Windows Portable (.zip)</strong></a>
+    <a href="https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Windows-v1.2.0.zip"><strong>Windows Portable (.zip)</strong></a>
     &nbsp;&nbsp;•&nbsp;&nbsp;
-    <a href="https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-v1.0.1.apk"><strong>Download for Android (.apk)</strong></a>
+    <a href="https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-v1.2.0.apk"><strong>Download for Android (.apk)</strong></a>
     &nbsp;&nbsp;•&nbsp;&nbsp;
     <a href="https://github.com/FlyFil321/groove-bubble-releases/releases"><strong>All Releases</strong></a>
   </p>
@@ -23,7 +23,8 @@
 
 * **Lightweight & Standalone:** Portable Windows `.exe` (zero Python or FFmpeg setup, zero Electron bloat) paired with a native Android `.apk` featuring background playback, lock-screen controls, and built-in voice commands.
 * **Clean, Ad-Free Audio:** Streams ad-free and prefers explicit/studio cuts while preserving remixes, remasters, live recordings, and acoustic versions.
-* **Discovery & Stereo FM Tuner:** Weekly Discovery, personalized For You recommendations (Deezer related artists + soft-decay anti-clumping), 12 FM Tuner Stations with endless autoplay, and custom mood/genre mixes.
+* **Discovery & Stereo FM Tuner:** Weekly Discovery, personalized For You recommendations (Deezer related artists + soft-decay anti-clumping), 12 FM Tuner Stations + 8 Mood Stations with endless autoplay, 6 live 24h-cached Charts (Top Songs, New Releases, Rock, Hip-Hop, Indie & Alt, Pop), and custom mood/genre mixes.
+* **Fast Loading & Deck Controls:** Warm stream resolver, dynamic cache + 2-track lookahead prefetch, fast-start FFmpeg, single-instance window focus, and a minimal Settings gear (playback preferences, optional Last.fm API key, cache/update tools, and 3-mode fullscreen cover animations).
 * **Library & Imports:** Like/Dislike taste tuning, public Spotify playlist URL import, Amazon Music CSV/clipboard import (with flexible headers), and 1-tap `groove_bubble_sync.json` cross-device sync.
 * **Spoken Word & Hi-Fi Extras:** Podcasts (RSS + iTunes search + resume timestamps), Audiobooks (LibriVox + local `.mp3`, `.m4b`, `.m4a`, `.ogg`, `.flac`), 5-band persistent Vintage EQ, LRCLIB synced lyrics, pop-out miniplayer, and Fullscreen adaptive album-art wave visualizer.
 * **Privacy-First:** No accounts, no tracking, zero cloud storage — all playlists, likes, history, and databases stay strictly on your own device.
@@ -32,15 +33,15 @@
 
 ## Install & First-Run Tips
 
-### Windows Installer — Recommended (`GrooveBubble-Setup-v1.1.0.exe`)
-1. Download and run **[GrooveBubble-Setup-v1.1.0.exe](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Setup-v1.1.0.exe)** (no administrator rights required; installs to `%LOCALAPPDATA%\Programs\GrooveBubble` with Start Menu & optional Desktop shortcuts).
+### Windows Installer — Recommended (`GrooveBubble-Setup-v1.2.0.exe`)
+1. Download and run **[GrooveBubble-Setup-v1.2.0.exe](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Setup-v1.2.0.exe)** (no administrator rights required; installs to `%LOCALAPPDATA%\Programs\GrooveBubble` with Start Menu & optional Desktop shortcuts).
 2. **One-click updates:** Future releases can be installed directly from the in-app **Update** banner (verified with SHA-256 before launching).
-3. **Portable option:** Prefer a zero-install folder? Download **[GrooveBubble-Windows-v1.1.0.zip](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Windows-v1.1.0.zip)**, unzip anywhere, and run `GrooveBubble.exe` (or `Create Desktop Shortcut.bat`).
+3. **Portable option:** Prefer a zero-install folder? Download **[GrooveBubble-Windows-v1.2.0.zip](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-Windows-v1.2.0.zip)**, unzip anywhere, and run `GrooveBubble.exe` (or `Create Desktop Shortcut.bat`).
 4. **Windows SmartScreen note:** Because this is an unsigned indie app, Windows may show a *"Windows protected your PC"* prompt on first launch — click **More info** → **Run anyway**.
 5. **Local data:** Your library database (`groove_bubble.db`), logs, `.env`, and `media/` are stored under **`%LOCALAPPDATA%\GrooveBubble\`** (with automatic one-time migration if upgrading from an older folder), so updating or uninstalling never touches your playlists or likes.
 
-### Android (`GrooveBubble-v1.0.1.apk`)
-1. Download **[GrooveBubble-v1.0.1.apk](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-v1.0.1.apk)** on your phone (or open it from Google Drive).
+### Android (`GrooveBubble-v1.2.0.apk`)
+1. Download **[GrooveBubble-v1.2.0.apk](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/GrooveBubble-v1.2.0.apk)** on your phone (or open it from Google Drive).
 2. Tap the `.apk` file and allow **"Install unknown apps"** for your browser or Files app if prompted, then tap **Install**.
 3. **Permissions:** Microphone permission is only requested if you tap the voice-command mic button.
 4. **Sample voice commands:**
@@ -76,8 +77,8 @@
 
 ### What's Included & Checksums
 Each release publishes five clean artifacts:
-* `GrooveBubble-Setup-v1.1.0.exe` — Recommended Windows installer (per-user, no admin required, supports one-click in-app updates)
-* `GrooveBubble-Windows-v1.1.0.zip` — Portable Windows desktop app (`GrooveBubble.exe`, bundled FFmpeg/FFprobe, shortcut helper)
-* `GrooveBubble-v1.0.1.apk` — Standalone Android app
+* `GrooveBubble-Setup-v1.2.0.exe` — Recommended Windows installer (per-user, no admin required, supports one-click in-app updates)
+* `GrooveBubble-Windows-v1.2.0.zip` — Portable Windows desktop app (`GrooveBubble.exe`, bundled FFmpeg/FFprobe, shortcut helper)
+* `GrooveBubble-v1.2.0.apk` — Standalone Android app
 * [`version.json`](https://github.com/FlyFil321/groove-bubble-releases/releases/latest/download/version.json) — Machine-readable release manifest with **SHA-256 checksums** for all downloads
 * `INSTALL.txt` — Offline quick-start guide
